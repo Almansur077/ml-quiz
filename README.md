@@ -2,13 +2,13 @@
 
 **▶ Live:** https://almansur077.github.io/ml-quiz/
 
-A single-page quiz I made to prepare for the defence of my machine-learning project: [student-performance-ml](https://github.com/Almansur077/student-performance-ml).
+A single-page quiz I made for the *Introduction to Machine Learning* course at KBTU. It covers the core ideas you need before building models like the one in [student-performance-ml](https://github.com/Almansur077/student-performance-ml):
 
-It covers the questions a TA actually asks:
-- metrics: MAE vs RMSE, R², cross-validated R²
-- data leakage and why `G1`/`G2` were dropped
-- scaling and one-hot encoding
-- how SVR, KNN and decision trees work
-- reading the error-analysis results
+- overfitting: train vs test accuracy
+- redundant and correlated features
+- robust scaling with the median and outliers
+- vectors and the dot product
+- KNN: majority vote and `fit()`
+- features vs target in supervised learning
 
-Questions are in Russian, terms in English. Zero dependencies: one `index.html` that works offline.
+Includes multiple-choice and fill-in-the-code questions with instant feedback. Zero dependencies: one `index.html` that works offline.
